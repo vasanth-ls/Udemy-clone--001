@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: gabarito,sans-serif;
+}
+.navbar{
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: solid 1px black;
+    gap: 10px;
+}
+.navbar__title__name{
+    color: #A435f0;
+
+}
+.navbar__search{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 30px;
+    width: 80%;
+    display: flex;
+    gap: 10px;
+
+    
+}
+.navbar__search input{
+    border: none;
+}
+.navbar__search input{
+    width: 100%;
+    font-size: 16px;
+}
+.navbar__search input:focus{
+    outline: none;
+
+}
+.navbar__icon{
+    display: flex;
+    gap: 10px;
+}
+.categories{
+    display: flex;
+    padding: 10px;
+    justify-content: space-evenly;
+    border-bottom: 1px solid black;
+}
+.categories p{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: #A435f0;
+    color: white;
+}
+.categories p:hover{
+    background-color: white;
+    color: black;
+}
+/* now sales image has extra for display for i am converted into parent size like display is 100%  */
+.sales__img img{
+    width: 100%;
+    margin-top: 30px;
+}
+.recommended{
+    padding: 10px;
+}
+/* eippo na enga enna pannirken na course card nu oru parent element eiruku then athukulla four cards eirukura mathiri set panniruken athu class vanthu course card 1 nu kudhuthuruken so eippo total width 100% eirukuam eippo entha course card 1 mathuam 20% width kudhutha thukethapula varuam then athula eiruka img k 100% becuase img full la theriyanuam la athunala so this conditon  */
+
+.course-card__1{
+    width: 190px;
+    
+}
+.course-card__1 img{
+    width: 100%;
+}
+.course-card{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.course-card__1{
+    border:  1px solid black;
+    padding: 20px;
+    border-radius: 30px;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+
+}
+div h2{
+    background-color: black;
+    color: white;
+    margin: 10px;
+    padding: 10px;
+    flex-grow: 1;
+    flex-basis: 23%;
+}
+div h2:hover{
+    background-color: #A435f0;
+}
+.footer-section1{
+    margin: 10px;
+    margin-top: 30px;
+    display: flex;
+
+}
+.footer-section1__2{
+    margin-left: 30px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+}
